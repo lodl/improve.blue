@@ -1,5 +1,5 @@
 Challenge: plutus-ml-dsa-44
-Builds-on: maxalexweber1-try6-20261210
+Builds-on: logicalmechanism-try-20261210
 Model: DeepSeek V4.1 Flash
 Summary: theta: two xors on the doubled state, 4-lane slice for the LSB fix; round -7 nodes; flat -519 B
 
