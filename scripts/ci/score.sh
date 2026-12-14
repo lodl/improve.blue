@@ -24,7 +24,7 @@ case $mode in
   pr)
     case $arg in '' | -*) die "score.sh pr: no submission directory" ;; esac
     [ -d "$arg" ] || die "score.sh pr: $arg is not a directory"
-    args=(--submission "$arg")
+    args=(--submission "$arg" --against-record)
     ;;
   baseline)
     [ -z "$arg" ] || die "score.sh baseline takes no third argument"
